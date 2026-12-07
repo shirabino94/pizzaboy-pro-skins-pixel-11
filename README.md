@@ -106,6 +106,12 @@ The 20:9 images are a little shorter than the Pixel 11 panel: 2398 px against 24
 
 PizzaBoy Pro skin, Pizza Boy A Pro skin, PizzaBoy GBA skin, Google Pixel 11 emulator skin, Pixel 11 GBA skin, Game Boy Advance emulator skin Android, PizzaBoy custom layout, 20:9 GBA skin, Pixel 11 Pro, Pixel 11 Pro XL, foldable GBA skin.
 
+## License
+
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
+
+The skins are released under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You can use, share and modify them for free. Credit **shirabino94** and link to this repository. Commercial use, including selling the skins or putting them behind a paywall, is not allowed.
+
 ## Disclaimer
 
 This is an unofficial fan project. It is not affiliated with or endorsed by the PizzaBoy developer, Google or Nintendo. "Game Boy Advance" and "Pixel" are trademarks of their owners and are used here only to describe compatibility. The skins contain no logos, artwork or ROMs from any game company.

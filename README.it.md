@@ -41,6 +41,12 @@ Una volta ridimensionate, le immagini 20:9 sono alte 2398 px contro i 2424 px de
 
 **Le posizioni dei tasti non sono indicate.** Gli sfondi non hanno tasti disegnati: croce direzionale, A/B, L/R e Start/Select li disegna PizzaBoy Pro. Posizionali sui pannelli colorati come ti è più comodo.
 
+## Licenza
+
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
+
+Le skin sono rilasciate con licenza [Creative Commons Attribuzione-Non commerciale 4.0 Internazionale (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.it). Puoi usarle, condividerle e modificarle gratis, citando **shirabino94** con un link a questo repository. L'uso commerciale non è consentito: niente vendita e niente accesso a pagamento.
+
 ## Nota
 
 Progetto non ufficiale, senza legami con lo sviluppatore di PizzaBoy, con Google o con Nintendo. Le skin non contengono loghi, artwork o ROM di aziende di videogiochi.
